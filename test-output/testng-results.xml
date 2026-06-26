@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="2" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser is Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Login is done Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Test Case is Pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser is Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Login is done Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Signout is Successful]]>
+    </line>
+    <line>
+      <![CDATA[Test Case is Pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser is Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Login is done Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Searching the product]]>
+    </line>
+    <line>
+      <![CDATA[Browser is Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Login is done Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Searching the product]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-06-25T22:04:53 IST" name="Suite" finished-at="2026-06-25T22:06:58 IST" duration-ms="125002">
+    <groups>
+    </groups>
+    <test started-at="2026-06-25T22:04:53 IST" name="Test" finished-at="2026-06-25T22:06:58 IST" duration-ms="125002">
+      <class name="smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st@4c12331b]" started-at="2026-06-25T22:05:52 IST" name="launchOfBrowser" finished-at="2026-06-25T22:05:56 IST" duration-ms="4003" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="loginClicking1st()[pri:0, instance:smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st@4c12331b]" started-at="2026-06-25T22:05:56 IST" name="loginClicking1st" finished-at="2026-06-25T22:06:23 IST" duration-ms="26928" status="FAIL">
+          <exception class="java.util.NoSuchElementException">
+            <full-stacktrace>
+              <![CDATA[java.util.NoSuchElementException
+at java.base/java.util.LinkedHashMap$LinkedHashIterator.nextNode(LinkedHashMap.java:758)
+at java.base/java.util.LinkedHashMap$LinkedKeyIterator.next(LinkedHashMap.java:778)
+at smokeSuite.AB66_E2E.SearchResultPage.clickingOn1stproduct(SearchResultPage.java:26)
+at smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st.loginClicking1st(TC3_LoginSearchingClicking1st.java:33)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.util.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is Launched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Login is done Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Searching the product]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginClicking1st -->
+        <test-method is-config="true" signature="quitOfBrowser()[pri:0, instance:smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st@4c12331b]" started-at="2026-06-25T22:06:23 IST" name="quitOfBrowser" finished-at="2026-06-25T22:06:25 IST" duration-ms="2007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitOfBrowser -->
+      </class> <!-- smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st -->
+      <class name="smokeSuite.AB66_E2E.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AB66_E2E.TC1_LoginToAmazon@4802796d]" started-at="2026-06-25T22:04:53 IST" name="launchOfBrowser" finished-at="2026-06-25T22:04:57 IST" duration-ms="3995" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="validCredentails()[pri:0, instance:smokeSuite.AB66_E2E.TC1_LoginToAmazon@4802796d]" started-at="2026-06-25T22:04:57 IST" name="validCredentails" finished-at="2026-06-25T22:05:13 IST" duration-ms="16020" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is Launched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Login is done Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Test Case is Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validCredentails -->
+        <test-method is-config="true" signature="quitOfBrowser()[pri:0, instance:smokeSuite.AB66_E2E.TC1_LoginToAmazon@4802796d]" started-at="2026-06-25T22:05:13 IST" name="quitOfBrowser" finished-at="2026-06-25T22:05:15 IST" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitOfBrowser -->
+      </class> <!-- smokeSuite.AB66_E2E.TC1_LoginToAmazon -->
+      <class name="smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart@7586beff]" started-at="2026-06-25T22:06:25 IST" name="launchOfBrowser" finished-at="2026-06-25T22:06:29 IST" duration-ms="4203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="loginToCart()[pri:0, instance:smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart@7586beff]" started-at="2026-06-25T22:06:29 IST" name="loginToCart" finished-at="2026-06-25T22:06:56 IST" duration-ms="26609" status="FAIL">
+          <exception class="java.util.NoSuchElementException">
+            <full-stacktrace>
+              <![CDATA[java.util.NoSuchElementException
+at java.base/java.util.LinkedHashMap$LinkedHashIterator.nextNode(LinkedHashMap.java:758)
+at java.base/java.util.LinkedHashMap$LinkedKeyIterator.next(LinkedHashMap.java:778)
+at smokeSuite.AB66_E2E.SearchResultPage.clickingOn1stproduct(SearchResultPage.java:26)
+at smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart.loginToCart(TC4_LoginSearchingWishlistAddToCart.java:33)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.util.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is Launched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Login is done Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Searching the product]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginToCart -->
+        <test-method is-config="true" signature="quitOfBrowser()[pri:0, instance:smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart@7586beff]" started-at="2026-06-25T22:06:56 IST" name="quitOfBrowser" finished-at="2026-06-25T22:06:58 IST" duration-ms="2002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitOfBrowser -->
+      </class> <!-- smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart -->
+      <class name="smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout@1165b38]" started-at="2026-06-25T22:05:15 IST" name="launchOfBrowser" finished-at="2026-06-25T22:05:19 IST" duration-ms="4187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="loginAndLogout()[pri:0, instance:smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout@1165b38]" started-at="2026-06-25T22:05:19 IST" name="loginAndLogout" finished-at="2026-06-25T22:05:50 IST" duration-ms="30385" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is Launched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Login is done Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Signout is Successful]]>
+            </line>
+            <line>
+              <![CDATA[Test Case is Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginAndLogout -->
+        <test-method is-config="true" signature="quitOfBrowser()[pri:0, instance:smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout@1165b38]" started-at="2026-06-25T22:05:50 IST" name="quitOfBrowser" finished-at="2026-06-25T22:05:52 IST" duration-ms="2016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitOfBrowser -->
+      </class> <!-- smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
