@@ -58,4 +58,11 @@ public class HomePage
 		addToCartButton.click();
 	}
 	
+	public String searchingProductWithoutSignIN(String productname) throws InterruptedException
+	{
+		wait.until(ExpectedConditions.visibilityOf(search));
+		search.sendKeys(productname +Keys.ENTER);
+		return productname;
+	}
+	
 }

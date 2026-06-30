@@ -9,6 +9,9 @@
 			<class name="smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st" /> 
 			<class name="smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart" />
 			<class name="smokeSuite.AB66_E2E.TC05_Login_DeleteItemInCart" />
+			<class name="smokeSuite.AB66_E2E.TC06_SearchingMultipleProductWithoutLogin" />
+			<class name="smokeSuite.AB66_E2E.TC07_BuyProductFromCart" />
+			
 
 		</classes>
 	</test> <!-- Test -->
