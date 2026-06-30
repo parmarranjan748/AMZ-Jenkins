@@ -15,19 +15,12 @@ public class HomePage
 {
 	private WebDriver driver;
 	WebDriverWait wait=new WebDriverWait(driver, Duration.ofSeconds(10));
-	@FindBy(xpath="//span[@class='nav-line-2 ']")
-	private	WebElement accountAndList;
 	
-	@FindBy(xpath="//a[@data-nav-ref='nav_signin']")
-	private WebElement signin;
-	
-	
-	@FindBy(xpath="//span[text()='Sign Out']")
-	private WebElement signout;
-	
-
-	@FindBy(id="twotabsearchtextbox")
-	private WebElement search;
+	@FindBy(xpath="//span[@class='nav-line-2 ']")private	WebElement accountAndList;
+	@FindBy(xpath="//a[@data-nav-ref='nav_signin']")private WebElement signin;
+	@FindBy(xpath="//span[text()='Sign Out']")private WebElement signout;
+	@FindBy(id="twotabsearchtextbox")private WebElement search;
+	@FindBy(xpath="//a[@id='nav-cart']")private WebElement addToCartButton;
 	
 	public void searchingProduct() throws InterruptedException
 	{
@@ -58,6 +51,11 @@ public class HomePage
 	public HomePage(WebDriver driver)
 	{
 		PageFactory.initElements(driver,this);
+	}
+	public void addToCartLink() 
+	{
+		wait.until(ExpectedConditions.elementToBeClickable(addToCartButton));
+		addToCartButton.click();
 	}
 	
 }

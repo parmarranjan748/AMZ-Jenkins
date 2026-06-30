@@ -8,7 +8,7 @@
 			<class name="smokeSuite.AB66_E2E.TC2_LoginToAmazonAndLogout" />
 			<class name="smokeSuite.AB66_E2E.TC3_LoginSearchingClicking1st" /> 
 			<class name="smokeSuite.AB66_E2E.TC4_LoginSearchingWishlistAddToCart" />
-
+			<class name="smokeSuite.AB66_E2E.TC05_Login_DeleteItemInCart" />
 
 		</classes>
 	</test> <!-- Test -->
